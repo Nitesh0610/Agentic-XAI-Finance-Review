@@ -1,0 +1,91 @@
+{
+  "records_identified": 867,
+  "duplicates_removed": 46,
+  "records_screened": 821,
+  "excluded_rule_based": 388,
+  "excluded_reviewer": 89,
+  "studies_included": 344,
+  "excluded_rule_reasons": {
+    "no abstract available for screening": 148,
+    "no AI/ML component": 114,
+    "ineligible record type (dissertation)": 18,
+    "'credit' used in RL credit-assignment sense": 16,
+    "ineligible record type (software)": 15,
+    "finance term not used in a financial sense": 14,
+    "non-financial trading/market domain": 13,
+    "ineligible record type (dataset)": 13,
+    "ineligible record type (other)": 9,
+    "ineligible record type (report)": 8,
+    "ineligible record type (study-registration)": 6,
+    "ineligible record type (book)": 4,
+    "ineligible record type (supplementary-materials)": 3,
+    "ineligible record type (reference-entry)": 3,
+    "ineligible record type (retraction)": 1,
+    "ineligible record type (paratext)": 1,
+    "ineligible record type (peer-review)": 1,
+    "ineligible record type (conference-abstract)": 1
+  },
+  "excluded_reviewer_reasons": {
+    "outside financial decision support (non-financial or IT-engineering context)": 42,
+    "back-office process automation rather than a financial decision": 13,
+    "agent-based market simulation without an AI decision-support component": 12,
+    "adoption or perception survey without an AI system": 7,
+    "legal or economic theory without a system or evaluation": 6,
+    "agent-mediated payments/commerce infrastructure, not decision support": 5,
+    "'agent' refers to human banking agents": 4
+  },
+  "peer_reviewed": 250,
+  "preprints": 94,
+  "by_year": {
+    "2023": 2,
+    "2024": 15,
+    "2025": 81,
+    "2026": 246
+  },
+  "share_2025_2026": 95.1,
+  "contribution": {
+    "framework with empirical evaluation": 209,
+    "conceptual/governance framework": 97,
+    "benchmark/evaluation": 22,
+    "review/survey": 16
+  },
+  "domain_primary": {
+    "trading/portfolio/investment": 175,
+    "compliance/audit/regulatory": 59,
+    "fraud/AML/financial crime": 35,
+    "credit/lending": 29,
+    "general financial services": 22,
+    "financial analysis/QA/reporting": 20,
+    "advisory/personal finance": 4
+  },
+  "architecture": {
+    "tool-based or unspecified agent": 128,
+    "LLM multi-agent": 101,
+    "single LLM agent": 89,
+    "RL agent(s)": 26
+  },
+  "explanation_share_pct": {
+    "feature attribution (SHAP/LIME etc.)": 7.0,
+    "natural-language rationale": 13.4,
+    "retrieval/evidence grounding": 30.8,
+    "debate/critique/consensus": 12.5,
+    "symbolic/rule-based logic": 22.4,
+    "audit trail/decision log": 21.5
+  },
+  "any_explanation_mechanism_pct": 66.3,
+  "explicit_risk_control_pct": 21.2,
+  "human_in_the_loop_pct": 13.1,
+  "india_or_emerging_n": 14,
+  "india_or_emerging_pct": 4.1,
+  "mentions_regulation_pct": 37.8,
+  "empirical_n": 209,
+  "empirical_eval_pct": {
+    "transaction costs": 3.8,
+    "out-of-sample/backtest": 10.5,
+    "statistical testing": 6.7,
+    "explanation quality measured": 5.7,
+    "uncertainty/calibration": 15.3
+  },
+  "empirical_explanation_plus_audit_plus_risk_n": 8,
+  "empirical_explanation_plus_audit_plus_risk_pct": 3.8
+}

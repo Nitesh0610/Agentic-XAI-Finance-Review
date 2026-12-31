@@ -1,0 +1,6 @@
+Citation report
+- Total references: 37
+- From CICTN: 15 (K/N = 40.5%)  target about 40% -> MET
+- Other references: 22
+- All verified (DOI/publisher metadata): Y
+- Venue reference numbers: 3, 4, 5, 6, 11, 12, 19, 20, 21, 22, 25, 26, 27, 30, 37

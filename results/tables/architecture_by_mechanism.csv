@@ -1,0 +1,5 @@
+architecture,n,feature attribution (SHAP/LIME etc.),natural-language rationale,retrieval/evidence grounding,debate/critique/consensus,symbolic/rule-based logic,audit trail/decision log,explicit risk control
+tool-based or unspecified agent,128,8.6,12.5,23.4,3.1,18.0,29.7,21.9
+LLM multi-agent,101,5.9,19.8,37.6,26.7,26.7,17.8,17.8
+single LLM agent,89,3.4,11.2,42.7,5.6,20.2,19.1,16.9
+RL agent(s),26,15.4,0.0,0.0,26.9,34.6,3.8,46.2

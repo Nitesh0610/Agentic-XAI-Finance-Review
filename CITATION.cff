@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper."
+title: "Agentic AI for Explainable Financial Decision Support: A Review (review protocol, screening log, coding sheet and scripts)"
+authors:
+  - family-names: Kaushik
+    given-names: Nitesh
+    affiliation: "Amity University Haryana"
+  - family-names: Singla
+    given-names: Parveen
+    affiliation: "Amity University Haryana"
+  - family-names: Varshney
+    given-names: Pankaj Kr.
+    affiliation: "IITM, GGSIPU"
+repository-code: "https://github.com/Nitesh0610/Agentic-XAI-Finance-Review"
+license: MIT
+version: "1.0-paper"
+date-released: 2026-12-04

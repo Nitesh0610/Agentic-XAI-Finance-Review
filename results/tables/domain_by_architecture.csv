@@ -1,0 +1,9 @@
+domain_primary,LLM multi-agent,RL agent(s),single LLM agent,tool-based or unspecified agent,All
+advisory/personal finance,0,1,2,1,4
+compliance/audit/regulatory,11,0,21,27,59
+credit/lending,6,2,4,17,29
+financial analysis/QA/reporting,6,1,8,5,20
+fraud/AML/financial crime,10,1,7,17,35
+general financial services,3,1,8,10,22
+trading/portfolio/investment,65,20,39,51,175
+All,101,26,89,128,344

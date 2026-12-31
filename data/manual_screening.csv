@@ -1,0 +1,434 @@
+openalex_id,decision,reason,title
+https://openalex.org/W7160619825,exclude,outside financial decision support (non-financial or IT-engineering context),LLM agents for explainable bridge portfolio maintenance scheduling under uncertainty
+https://openalex.org/W7161015212,exclude,outside financial decision support (non-financial or IT-engineering context),Audit Ready AI Agentic Coding: ISO 27001 Governance for GitHub Copilot in Financial Services
+https://openalex.org/W7162798719,exclude,outside financial decision support (non-financial or IT-engineering context),PTCG-Bench: Can LLM Agents Master Pokémon Trading Card Game?
+https://openalex.org/W4400648045,exclude,outside financial decision support (non-financial or IT-engineering context),Data on the Move: Traffic-Oriented Data Trading Platform Powered by AI Agent with Common Sense
+https://openalex.org/W4412536555,exclude,outside financial decision support (non-financial or IT-engineering context),Network-Constrained P2P Trading: A Safety-Aware Decentralized Multi-Agent Reinforcement Learning Approach
+https://openalex.org/W7223984355,exclude,outside financial decision support (non-financial or IT-engineering context),The Architecture Design of AI Companion Teaching Portfolio System Based on Multi-Agent Collaboration
+https://openalex.org/W4416550736,exclude,outside financial decision support (non-financial or IT-engineering context),SurvAgent: Hierarchical CoT-Enhanced Case Banking and Dichotomy-Based Multi-Agent System for Multimodal Survival Prediction
+https://openalex.org/W7213445848,exclude,outside financial decision support (non-financial or IT-engineering context),Context-Aware Multi-Agent Ai Framework FOR Autonomous Quality Engineering in Enterprise Banking Platforms
+https://openalex.org/W7131403380,exclude,outside financial decision support (non-financial or IT-engineering context),Autonomous Data Stewardship: Multi-Agent AI for Real-Time Master Data Management in Financial Services
+https://openalex.org/W7166838000,exclude,outside financial decision support (non-financial or IT-engineering context),"Multi-Agent AI Consensus Framework for Autonomous Carbon Credit Verification using IoT, Satellite Data, and Blockchain"
+https://openalex.org/W4404485947,exclude,outside financial decision support (non-financial or IT-engineering context),Leveraging Multi-Agent Systems and Decentralised Autonomous Organisations for Tax Credit Tracking: A Case Study of the Superbonus 110% in Italy
+https://openalex.org/W7130705547,exclude,outside financial decision support (non-financial or IT-engineering context),The Ordo-Causal Attribution Deficit: A Prudential Capital Framework for Autonomous Multi-Agent Coding Systems in Financial Infrastructure
+https://openalex.org/W7239632292,exclude,outside financial decision support (non-financial or IT-engineering context),Trustworthy Agentic AI via Privacy-Preserving Synthetic Data: Lessons from Financial Tabular Data for PKG Systems
+https://openalex.org/W7235119493,exclude,outside financial decision support (non-financial or IT-engineering context),Adaptive Portfolio Control: A Human-Governed Agentic AI Framework for Sustaining Engineering Portfolios
+https://openalex.org/W7162666820,exclude,outside financial decision support (non-financial or IT-engineering context),Agentic Artificial Intelligence in Eye Banking: A Proposed Workflow
+https://openalex.org/W7204813388,exclude,outside financial decision support (non-financial or IT-engineering context),Grounded Checklist Partial Credit for Agent Skill Trajectories
+https://openalex.org/W7223238574,exclude,outside financial decision support (non-financial or IT-engineering context),"Who Approved This? Coding Agents, Human Accounts, and Merge-Gate Evidence at a Fintech Startup"
+https://openalex.org/W7224491735,exclude,outside financial decision support (non-financial or IT-engineering context),SCOPE-SQL: Structured Semantic Credit for Reinforcement Learning of Interactive SQL Repair Agent
+https://openalex.org/W7163190866,exclude,outside financial decision support (non-financial or IT-engineering context),Governing Agentic AI as Organizational Portfolios for Sustained Value: Evidence from a Japanese Industrial Conglomerate
+https://openalex.org/W7153307311,exclude,outside financial decision support (non-financial or IT-engineering context),Hierarchical Agentic Orchestration for Microservices: A Neuro-Symbolic Framework for Dynamic Workflow Composition in Decentralized Financial Systems
+https://openalex.org/W7204902483,exclude,outside financial decision support (non-financial or IT-engineering context),Team-Game Training Produces Reward Hacking: Factored Credit and Isolated Monitoring for Agentic Swarms
+https://openalex.org/W7240945280,exclude,outside financial decision support (non-financial or IT-engineering context),Why Unbounded Coding Agents Risk Trading Architectural Integrity for the Illusion of Speed
+https://openalex.org/W7167238597,exclude,outside financial decision support (non-financial or IT-engineering context),"An Agentic AI Control Plane for 6G Network Slice Orchestration, Monitoring, and Trading"
+https://openalex.org/W7204619536,exclude,outside financial decision support (non-financial or IT-engineering context),Integrating Agentic AI and Generative AI into Cloud-Native DevOps Pipelines for Financial Payment Systems
+https://openalex.org/W7239895767,exclude,outside financial decision support (non-financial or IT-engineering context),Autonomous API Governance Using Agentic AI for Cloud-Native Financial Platforms
+https://openalex.org/W7203673380,exclude,outside financial decision support (non-financial or IT-engineering context),Cloud-Native Financial Automation Using Agentic AI and DevOps-Integrated Generative Intelligence
+https://openalex.org/W7165671258,exclude,outside financial decision support (non-financial or IT-engineering context),Forward Engineering Financial Data Systems: A Skills Framework for AI Coding Agents in Regulated Environments
+https://openalex.org/W7214797215,exclude,outside financial decision support (non-financial or IT-engineering context),Too Far to Turn Back: Prior-Art Blindness Increases With Project Investment in Autonomous Research Agents
+https://openalex.org/W7165109907,exclude,outside financial decision support (non-financial or IT-engineering context),Agentic generative AI-enabled microservices framework for intelligent financial data processing in java-based enterprise systems
+https://openalex.org/W7214793089,exclude,outside financial decision support (non-financial or IT-engineering context),Agentic AI for Nitrogen Optimisation and Carbon Sequestration in Rice Straw Incorporated Paddy Systems: A Pathway to Carbon Trading in India
+https://openalex.org/W4390278794,exclude,outside financial decision support (non-financial or IT-engineering context),A Study on Inclusive Real Estate Finance Policy using Generative AI - Focusing on Expanding The Work of Real Estate Agents Related to The Designation of Opportunity Development Zone -
+https://openalex.org/W7214894528,exclude,outside financial decision support (non-financial or IT-engineering context),"Traditional macroeconomics relies on national income identities to establish a flow-centered analytical paradigm, implicitly treating flow as the determinant of stock and current transaction behavior as the determinant of the economic steady state. Although this framework maintains accounting and statistical consistency, it reverses the causal structure of actual economic operation and is unable to adequately explain a number of contemporary macroeconomic phenomena, including divergent growth performance, divergence between economic activity and debt accumulation, and the widespread experience of deflationary pressure. To overcome these limitations, this paper develops a comprehensive stock-determination theoretical framework in four interrelated sections. Section 1, Stock–Flow–Cycle, establishes the foundational principles of the Stock–Flow–Cycle paradigm. It resets the conventional economic understanding of stock and flow, proposing that stock constitutes the necessary prior condition for economic activity, while flow represents the outcome of the operation of stock under a given cycle constraint. It introduces the concept of necessary stock and demonstrates the determining role of changes in cycle structure in shaping the economic steady state. Section 2, Saved Cost, further develops the concept of necessary stock into a core theoretical principle. It breaks from the conventional definitions of saving and cost under a flow-centered perspective and establishes the equivalence among Saved, Cost, and Stock, which is referred to as Saved Cost. Through cases involving differences in the cycles of individual economic agents, it demonstrates the rigid constraint imposed by Saved Cost, its transferability across economic agents, and the macroeconomic fallacy of composition that can arise when economy-wide expenditure restraint occurs simultaneously across economic agents. Section 3, Economic Cycle, builds on the Stock–Flow–Cycle and Saved Cost principles to establish a comprehensive theory of economic-cycle conservation. It develops an equilibrium model linking the Capital Cycle and the Economic Object Cycle, derives a quantitative system of equations, and provides a unified framework for explaining the underlying operation of production, consumption, investment, income, expenditure, and other forms of economic activity. It further clarifies the core mechanism through which macroeconomic Saved Cost emerges from the aggregation of heterogeneous microeconomic cycles. Section 4, National Capital, applies the theoretical paradigm to macroeconomic reality. It redefines the nature of national capital and debt, reinterpreting debt as an allocation of existing free stock rather than an intertemporal overdraft on future income, and uses Chinese macroeconomic data to examine the mechanisms of Stock Ceiling and Stock Replacement. It further explains the deeper mechanisms underlying the long-term divergence between GDP and debt accumulation and the differentiation of national wealth. Based on the integrated analysis developed across these four sections, this paper develops a macroeconomic analytical paradigm distinct from mainstream economics. It provides an alternative theoretical basis for understanding the operation of modern economies and for analyzing and improving macroeconomic policy and regulation."
+https://openalex.org/W7240065083,exclude,outside financial decision support (non-financial or IT-engineering context),From Dense Multilingual Embeddings to Calibrated Local-First Phishing Triage: An Empirical Systems Audit of Explainable AI Trade-Offs and Agentic Guardrails
+https://openalex.org/W7234801408,exclude,outside financial decision support (non-financial or IT-engineering context),Towards Trustworthy Multi-Agent Cybersecurity Architectures for Financial Critical Infrastructures
+https://openalex.org/W7140393583,exclude,outside financial decision support (non-financial or IT-engineering context),A Neuro-Symbolic Multi-Agent Framework for Adaptive Threat Detection in Financial Cyber-Physical Systems
+https://openalex.org/W7114892795,exclude,outside financial decision support (non-financial or IT-engineering context),Agentic AI-Driven Threat Detection and Mitigation Architectures for Financial Data Security: Protecting Retirement and Wealth Management Platforms
+https://openalex.org/W7155419494,exclude,outside financial decision support (non-financial or IT-engineering context),"The Convergent Cyber Threat Horizon in Financial Services: Artificial Intelligence, Agentic Systems, Deepfakes, Quantum Computing, and the Mythos of Large Language Models"
+https://openalex.org/W7234109807,exclude,outside financial decision support (non-financial or IT-engineering context),Securing Agentic Generative AI on Financial Data Lakehouses: A Governance-Aligned Containment Architecture
+https://openalex.org/W7131118548,exclude,outside financial decision support (non-financial or IT-engineering context),Quantum-Resilient Secure Framework for Agentic LLM Workflows in E-Commerce and FinTech Systems
+https://openalex.org/W7202026110,exclude,outside financial decision support (non-financial or IT-engineering context),Intent-Aware Enterprise Architecture Using Persistent AI Agents for Dynamic FinTech Service Composition
+https://openalex.org/W7163031135,exclude,outside financial decision support (non-financial or IT-engineering context),MODELING FINANCIAL INDICATORS OF AI AGENT IMPLEMENTATION: OPTIMIZING BUSINESS MARGIN AND CUSTOMER SERVICE LTV
+https://openalex.org/W7170148932,exclude,outside financial decision support (non-financial or IT-engineering context),From Data to Themes: Aspect Mining Meets Agentic AI for Financial Metadata Discovery
+https://openalex.org/W7167071975,exclude,"agent-mediated payments/commerce infrastructure, not decision support",Agent-to-Agent Finance: Blockchain Payments and Trust Infrastructure for Autonomous AI Agents
+https://openalex.org/W7155054397,exclude,"agent-mediated payments/commerce infrastructure, not decision support",Agent Card Infrastructure (ACI): A Programmable Financial Control Layer for Autonomous AI Agents
+https://openalex.org/W7133296279,exclude,"agent-mediated payments/commerce infrastructure, not decision support",Financial Pre-Attestation for Autonomous Agent Commerce: A Binary Accountability Framework for Irreversible AI-Initiated Transactions
+https://openalex.org/W7161849004,exclude,"agent-mediated payments/commerce infrastructure, not decision support",A Conceptual Systems Governance Framework for Autonomous Financial Execution: The Sovereign Payment Agent Model
+https://openalex.org/W7204493689,exclude,"agent-mediated payments/commerce infrastructure, not decision support","Expressible, Advisory, or Unenforceable: A Conformance Analysis of Delegated Financial Authority in Deployed Agent-Payment Protocols"
+https://openalex.org/W7225724713,exclude,'agent' refers to human banking agents,Agent Banking and Financial Inclusion in Nigeria
+https://openalex.org/W7220569595,exclude,'agent' refers to human banking agents,Influence of Agent Banking on the Nigerian Economy
+https://openalex.org/W4367146081,exclude,'agent' refers to human banking agents,Alternative delivery channels and impacts: agent banking
+https://openalex.org/W7204137841,exclude,'agent' refers to human banking agents,Bank Digitalization and Virtual Agents Driving Financial Inclusion and Data Protection
+https://openalex.org/W7160144982,exclude,agent-based market simulation without an AI decision-support component,MODELLING THE INTERACTION OF AI AGENTS IN DIGITAL TRADING SYSTEMS
+https://openalex.org/W7238721902,exclude,agent-based market simulation without an AI decision-support component,Synthetic Realism in Finance: A High-Fidelity Market Simulation with Adaptive LLM Agents
+https://openalex.org/W7114899383,exclude,agent-based market simulation without an AI decision-support component,Homo Silicus is Hyper-Rational: Why LLM Agents Fail to Replicate Attention-Driven Trading
+https://openalex.org/W4390874782,exclude,agent-based market simulation without an AI decision-support component,Explainability and Interpretability in Decision Trees and Agent Based Modelling When Approximating Financial Time Series. A Matter of Balance with Performance
+https://openalex.org/W7213293100,exclude,agent-based market simulation without an AI decision-support component,A Hybrid AI Framework for Investor Sentiment: Causal Inference and Multi-Agent Simulation in China's Stock Market
+https://openalex.org/W4313680139,exclude,agent-based market simulation without an AI decision-support component,fintech-kMC: Agent based simulations of financial platforms for design and testing of machine learning systems
+https://openalex.org/W4416046256,exclude,agent-based market simulation without an AI decision-support component,Classifying and clustering trading agents
+https://openalex.org/W7155418840,exclude,agent-based market simulation without an AI decision-support component,Forecasting financial cascades: A heterogeneous agent-based approach with Tsallis entropy
+https://openalex.org/W4385291703,exclude,agent-based market simulation without an AI decision-support component,Agent-Based Modelling for Real-World Stock Markets under Behavioral Economic Principles
+https://openalex.org/W3121104085,exclude,agent-based market simulation without an AI decision-support component,How to Identify Investor's types in real financial markets by means of agent based simulation
+https://openalex.org/W4281255086,exclude,agent-based market simulation without an AI decision-support component,Estimating Behavioral Agent-Based Models for Financial Markets through Machine Learning Surrogates
+https://openalex.org/W4401178510,exclude,agent-based market simulation without an AI decision-support component,Financial Revolution through Agent-based Artificial Simulation Computational Models for Predicting Market Behavior
+https://openalex.org/W7129611951,exclude,adoption or perception survey without an AI system,AI Agent Adoption in Banking A Quantitative Analysis with Focus on Bangladeshi Customer Services
+https://openalex.org/W7128770528,exclude,adoption or perception survey without an AI system,FINANCIAL INCLUSION WITH THE HELP OF AGENTIC AI AND ITS EFFECT ON DIGITAL BANKING AND MICROFINANCE
+https://openalex.org/W7212164893,exclude,adoption or perception survey without an AI system,Human–AI co-entrepreneurship in fintech: A multi-stakeholder exploration of agentic AI in entrepreneurial finance and consumer engagement
+https://openalex.org/W7137964617,exclude,adoption or perception survey without an AI system,Measuring agentic AI adoption and control frameworks in finance
+https://openalex.org/W7172001452,exclude,adoption or perception survey without an AI system,Agentic AI Deployment Readiness and Responsible Value Realization in Sustainable Banking
+https://openalex.org/W4416342598,exclude,adoption or perception survey without an AI system,Empowering Investor Engagement: Role of Agentic AI in Financial Advisory Adoption
+https://openalex.org/W7220474334,exclude,adoption or perception survey without an AI system,SCAI: USER ACCEPTANCE OF A SHARIAH-COMPLIANT CONVERSATIONAL AGENT FOR PROMOTING ISLAMIC FINANCIAL LITERACY AMONG MARGINALIZED COMMUNITIES
+https://openalex.org/W7207561401,exclude,legal or economic theory without a system or evaluation,Agency theory in the context of using AI agents in financial intermediation
+https://openalex.org/W7236558777,exclude,legal or economic theory without a system or evaluation,"The Legal Architecture of Autonomous Finance: Governing AI Agents, Digital Assets, and Automated Financial Decisions"
+https://openalex.org/W7166874919,exclude,legal or economic theory without a system or evaluation,"Delegation Rights: Property, Agency, and Investment Incentives in the Age of AI Agents"
+https://openalex.org/W7172103150,exclude,legal or economic theory without a system or evaluation,"AI WITHOUT GUARDRAILS SERIES, PAPER 2 When the Algorithm Acts Accountability, Governance, and the Agentic AI Crisis in Banking"
+https://openalex.org/W7214524565,exclude,legal or economic theory without a system or evaluation,"Critical Anatomical Review of ""Scalable Runtime Governance for Agentic AI in Financial Services"" (Szpruch et al., 2026)"
+https://openalex.org/W7130725968,exclude,legal or economic theory without a system or evaluation,"Agentic AI, Retrieval-Augmented Generation, and the Institutional Turn: Legal Architectures and Financial Governance in the Age of Distributional AGI"
+https://openalex.org/W4412779838,exclude,back-office process automation rather than a financial decision,Intelligent intercompany automation: enhancing financial settlements with AI agents
+https://openalex.org/W4414535119,exclude,back-office process automation rather than a financial decision,FinRobot: Generative Business Process AI Agents for Enterprise Resource Planning in Finance
+https://openalex.org/W7168141617,exclude,back-office process automation rather than a financial decision,Research on the Application of AI Agents in Corporate Financial Budget Management
+https://openalex.org/W7134119521,exclude,back-office process automation rather than a financial decision,Models and Concepts of AI Agents in Financial Operations for Autonomous Payroll Processing
+https://openalex.org/W7155058608,exclude,back-office process automation rather than a financial decision,Automated Financial Reporting and Budget Allocation Using Rule-Based AI Agents in Corporate Information Systems: A Case Study of SMEs
+https://openalex.org/W7166578692,exclude,back-office process automation rather than a financial decision,Research on Audit Agents Based on RPA Technology: A Case Study of Deloitte's Financial Robot
+https://openalex.org/W7160337029,exclude,back-office process automation rather than a financial decision,From Batch to Real-Time: Multi-Agent AI Framework for Autonomous Financial Reconciliation in Wealth Management
+https://openalex.org/W7222850454,exclude,back-office process automation rather than a financial decision,FinGraph-MAR: A Graph Retrieval-Augmented Multi-Agent Framework for Intelligent Financial Back-Office Automation and SaaS Revenue Management
+https://openalex.org/W4414296899,exclude,back-office process automation rather than a financial decision,AI-Driven Reconciliation Agents for Financial Accuracy and Compliance in Cloud-Native Data Pipelines
+https://openalex.org/W7214046043,exclude,back-office process automation rather than a financial decision,Agentic AI for Intelligent Automation and Workflow Orchestration in Financial Store Reconciliation Systems
+https://openalex.org/W7166823336,exclude,back-office process automation rather than a financial decision,Financial Kinetic Stability: Deterministic Agentic Clearing for Order-to-Cash Resilience in Legacy ERP Systems
+https://openalex.org/W7127967269,exclude,back-office process automation rather than a financial decision,Transformation of institutional client onboarding processes through agent-based intelligent AI systems in high-risk financial infrastructure
+https://openalex.org/W7213970138,exclude,back-office process automation rather than a financial decision,"Designing Production-Grade Agentic AI for Continuous Payment Exception Monitoring, Hierarchical Authorization, and Governance in Financial Systems: An MCP, LLM, and RAG Implementation Architecture"
+https://openalex.org/W7224366940,include,meets eligibility criteria,Deploying LLM Agents for Auditable Complaint Investigation in Banking
+https://openalex.org/W4414535303,include,meets eligibility criteria,Standard Benchmarks Fail -- Auditing LLM Agents in Finance Must Prioritize Risk
+https://openalex.org/W7242409739,include,meets eligibility criteria,Trustworthy Autonomous AI Agents in Financial Decision-Making for Explainable AI Perspective
+https://openalex.org/W7222930636,include,meets eligibility criteria,Auditable Autonomy: Governance and Traceability of AI Agent Decisions in Financial Services
+https://openalex.org/W7151614737,include,meets eligibility criteria,Quantifying Trust: Financial Risk Management for Trustworthy AI Agents
+https://openalex.org/W7234548886,include,meets eligibility criteria,Faogf: Auditable Evidence Provenance For Autonomous Financial Ai Agents On Opentelemetry
+https://openalex.org/W7138031573,include,meets eligibility criteria,OpenRegAI: A Multi-Agent Framework for Explainable Financial Fraud Detection and Automated Regulatory Auditing
+https://openalex.org/W7241990662,include,meets eligibility criteria,AI Agent Observability in Finance: A Survey of LLM Trading Agents
+https://openalex.org/W7223050682,include,meets eligibility criteria,"Verifiable Delegated Authority for LLM Agents in Banking: A Formal Architecture, Capability Protocol, and Audit Guarantees"
+https://openalex.org/W7171831813,include,meets eligibility criteria,The agentic turn in finance: AI agents in financial decision-making
+https://openalex.org/W7220660652,include,meets eligibility criteria,Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents
+https://openalex.org/W7220201932,include,meets eligibility criteria,"Federated Causal-NeuroSymbolic Architectures for Auditable, Self-Governing, and Economically Rational AI Agents in Financial Systems"
+https://openalex.org/W7235919312,include,meets eligibility criteria,ATLAS-Finance: Benchmarking AI Agents in Realistic Banking Environments
+https://openalex.org/W7147307203,include,meets eligibility criteria,Research on AI Agents in Quantitative Investment
+https://openalex.org/W4413356637,include,meets eligibility criteria,Autonomous AI Agents for Personalized Financial Negotiation in Consumer Banking
+https://openalex.org/W7241638056,include,meets eligibility criteria,LLM Agent Performance on Obfuscated Financial Data
+https://openalex.org/W7168645055,include,meets eligibility criteria,Autonomous LLM Agents in Financial Markets — Systematic Review
+https://openalex.org/W4417291085,include,meets eligibility criteria,Knowledge-Augmented Large Language Model Agents for Explainable Financial Decision-Making
+https://openalex.org/W4415320254,include,meets eligibility criteria,The Evolution of Alpha in Finance Harnessing Human Insight and LLM Agents
+https://openalex.org/W4414088766,include,meets eligibility criteria,A Study on an Explainable GPT-Based Stock Investment Analysis System : Integrated Design of RAG Structure and Multi-AI Agent Framework
+https://openalex.org/W7134811482,include,meets eligibility criteria,FinToolBench: Evaluating LLM Agents for Real-World Financial Tool Use
+https://openalex.org/W7203862312,include,meets eligibility criteria,ReguSim: Evaluating LLM Agent Rule Grounding in Financial Compliance
+https://openalex.org/W7162582690,include,meets eligibility criteria,FinHarness: An Inline Lifecycle Safety Harness for Finance LLM Agents
+https://openalex.org/W7225807637,include,meets eligibility criteria,BuySideFlow: A Point-in-Time Benchmark for LLM Agents in Investment Research
+https://openalex.org/W7171927427,include,meets eligibility criteria,A Multi-Agent AI Framework for Explainable and Low-Latency Investment Analytics in Structured Finance
+https://openalex.org/W7128728076,include,meets eligibility criteria,Sleipnir: Multi-agent based stock operator framework with interpretability
+https://openalex.org/W7167519610,include,meets eligibility criteria,Multi-agent LLMs for Transparent and Trustworthy Financial Decision Support
+https://openalex.org/W7222284188,include,meets eligibility criteria,Argus Financial Data Infrastructure for AI Agents and Human-Directed Trading
+https://openalex.org/W4406914358,include,meets eligibility criteria,A Literature Review of Gen AI Agents in Financial Applications: Models and Implementations
+https://openalex.org/W4407615570,include,meets eligibility criteria,"Advancing innovation in financial stability: A comprehensive review of ai agent frameworks, challenges and applications"
+https://openalex.org/W7117541764,include,meets eligibility criteria,AI Agent Architecture for Decentralized Trading of Alternative Assets
+https://openalex.org/W7134064694,include,meets eligibility criteria,FinRetrieval: A Benchmark for Financial Data Retrieval by AI Agents
+https://openalex.org/W7163128914,include,meets eligibility criteria,Absorbing Complexity: An Interaction-Native Knowledge Harness for Financial LLM Agents
+https://openalex.org/W4413909532,include,meets eligibility criteria,The Evolution of Financial Analysis: From Manual Methods to AI and AI Agents
+https://openalex.org/W7147238060,include,meets eligibility criteria,Multi-Agent Explainable Trading System (MAETS): A Cooperative Deep Reinforcement Learning Framework for Transparent and Risk-Aware Automated Portfolio Management
+https://openalex.org/W7160768852,include,meets eligibility criteria,Machine Economic Agency: Risk-First Longitudinal Evaluation of Financial LLM Agents
+https://openalex.org/W7162945873,include,meets eligibility criteria,"Oracle AI: Agentic AI and Enterprise ApplicationsTransforming Cloud ERP, Financial Systems, and Compliance Through Autonomous Multi-Agent Architectures"
+https://openalex.org/W7203872870,include,meets eligibility criteria,FinSkillBench: Evaluating AI Agents and Domain Skills for Investment Management
+https://openalex.org/W7155544495,include,meets eligibility criteria,An Explainable AI Multi-Agent Recommender System for Financial Document Access Control
+https://openalex.org/W7169781538,include,meets eligibility criteria,Intelligent Decision Support Driven by AI Agents in Financial Operations
+https://openalex.org/W7234450046,include,meets eligibility criteria,Multi-Agent Generative AI Orchestration for Secure and Auditable Banking Automation
+https://openalex.org/W7214984793,include,meets eligibility criteria,CredWise: A Controlled Agentic Decision-Intelligence Framework for Explainable and Auditable Credit-Risk Assessment
+https://openalex.org/W7148629378,include,meets eligibility criteria,"Autonomous AI agents in decentralized finance: Market dynamics, application areas, and theoretical implications"
+https://openalex.org/W7127425913,include,meets eligibility criteria,Debate-to-Decide: A Deliberative Multi-Agent Framework for Fair and Explainable Student Credit Scoring
+https://openalex.org/W7225576164,include,meets eligibility criteria,Human-in-the-Loop AI Agentic Model Implementation in Financial Institutions
+https://openalex.org/W7236743037,include,meets eligibility criteria,Explainable Multi-Agent Financial Advisory: Design and Comparative Evaluation of Collaborative Reasoning Models for Investment Recommendation
+https://openalex.org/W7136504384,include,meets eligibility criteria,Policy Convergence and Explainable Stability in Orchestrated Multi-Agent LLM Trading Frameworks
+https://openalex.org/W7213332490,include,meets eligibility criteria,"FEDERATED AI AGENTS FOR COLLABORATIVE DECISION ANALYTICS ACROSS RETAIL, BANKING, AND NETWORK INFRASTRUCTURES"
+https://openalex.org/W7214765333,include,meets eligibility criteria,Governing AI Agents in Banking: A Multi-Level Strategic Framework for Responsible Digital Transformation in Financial Ecosystems
+https://openalex.org/W7162687901,include,meets eligibility criteria,Bounded-Autonomy LLM Agents: A Structural Safety Architecture with a Live Algorithmic-Trading Case Study
+https://openalex.org/W7170141116,include,meets eligibility criteria,When Agents Trade: A Comprehensive Taxonomy of the AI Agent x DeFi Attack Surface
+https://openalex.org/W7106233827,include,meets eligibility criteria,Governing AI Agents in Banking: Agentic Rollback and the Path from Experiments to Safe Autonomy
+https://openalex.org/W7167574026,include,meets eligibility criteria,Governed AI Agents in Consumer Banking: Data Stewardship and Data Quality Framework for Credit Card and Deposit Analytics
+https://openalex.org/W4406484022,include,meets eligibility criteria,Explainable post hoc portfolio management financial policy of a Deep Reinforcement Learning agent
+https://openalex.org/W7167599402,include,meets eligibility criteria,Application and Impact of Large Language Model (LLM) Agents in Financial Operations and Public Policy
+https://openalex.org/W4411264758,include,meets eligibility criteria,Computational argumentation based multi-agent consensual approach for semantically interpretable credit rating
+https://openalex.org/W7161675669,include,meets eligibility criteria,A Secure and Transparent Multi-Agent Framework for Automated Financial Decision Systems
+https://openalex.org/W7214311441,include,meets eligibility criteria,"Multi-Agent Debate for Explainable Trading: Reasoning, Consensus, and Performance in Simulated Markets"
+https://openalex.org/W7133537078,include,meets eligibility criteria,A BIASAWARE MULTI-AGENT LARGE LANGUAGE MODEL FRAMEWORK FOR SAFE AND EXPLAINABLE RETAIL INVESTMENT ADVISORY
+https://openalex.org/W4414019821,include,meets eligibility criteria,Self-Adapting Financial Sentiment Oracles: LLM-Agent Swarms for Real-Time Market Prediction
+https://openalex.org/W7233975047,include,meets eligibility criteria,Capability-Scoped Containment and Cryptographically Verifiable Governance for Autonomous Financial AI Agents
+https://openalex.org/W7222825362,include,meets eligibility criteria,When No Enforceable Locus Exists: Availability and Representability in a Financial AI Agent Stack
+https://openalex.org/W7165796627,include,meets eligibility criteria,Enterprise-Scale Generative AI Agents for Secure and Governed Automation in Insurance and Public Financial Management
+https://openalex.org/W7202272565,include,meets eligibility criteria,Compliant AI Infrastructure for Regulated Finance: A tiered multi-agent framework with DLT audit trails for financial operations in DACH
+https://openalex.org/W7155504383,include,meets eligibility criteria,Investigating Knowledge Graphs for Context-Aware Search in Financial Transactional AI Agents
+https://openalex.org/W7203654049,include,meets eligibility criteria,Reasoning Beyond Prediction: A Neuro-Symbolic Multi-Agent Framework for Explainable Options Trading
+https://openalex.org/W7167737413,include,meets eligibility criteria,A Multi-Agent Generative AI Framework for Explainable Stock Market Analysis in Indian Equity Market
+https://openalex.org/W7135218322,include,meets eligibility criteria,AI Agents and Sarbanes-Oxley Internal Control: Six Structural Gaps in Financial Reporting
+https://openalex.org/W7223661915,include,meets eligibility criteria,MBABench-2.0: Evaluating AI Agents on Constructing Financial Spreadsheets Beyond Simple Verifiability
+https://openalex.org/W7171860679,include,meets eligibility criteria,"Human Oversight for Autonomous AI Agents: A Governance Framework for Healthcare, Finance, Energy, and Public Infrastructure"
+https://openalex.org/W4411730532,include,meets eligibility criteria,"Multi-Agent AI Systems for Secure, Transparent, and Compliant Fraud Surveillance in Cross-Border FinTech Operations"
+https://openalex.org/W4414032502,include,meets eligibility criteria,A Multi-Agent Framework for Personalized Credit Recommendations Using Interpretable Machine Learning and Large Language Models
+https://openalex.org/W4416198711,include,meets eligibility criteria,FactorMAD: A Multi-Agent Debate Framework Based on Large Language Models for Interpretable Stock Alpha Factor Mining
+https://openalex.org/W4414806477,include,meets eligibility criteria,When Hallucination Costs Millions: Benchmarking AI Agents in High-Stakes Adversarial Financial Markets
+https://openalex.org/W7154981679,include,meets eligibility criteria,Customer Financial Fraud Detection and Risk Profiling Using a Cloud-Native Swarm of AI Agents on AWS
+https://openalex.org/W7215221436,include,meets eligibility criteria,"The Synthetical Frontier of Agentic Autonomy: A Comprehensive Analysis of Generative AI, Multi-Agent Systems, and Interpretability in Modern Financial Ecosystems"
+https://openalex.org/W4404369585,include,meets eligibility criteria,FinVision: A Multi-Agent Framework for Stock Market Prediction
+https://openalex.org/W7160597885,include,meets eligibility criteria,"Intelligent Multi-Agent Architecture Leveraging Large Language Models for Transparent, Interactive Financial Analysis and Strategic Investment Recommendation"
+https://openalex.org/W7160835061,include,meets eligibility criteria,SHARP: A Self-Evolving Human-Auditable Rubric Policy for Financial Trading Agents
+https://openalex.org/W7123344054,include,meets eligibility criteria,FOMOCheck: AI Agent for Real-Time Detection of Pump-and-Dump Schemes in Solana-Based Decentralized Finance
+https://openalex.org/W7208812968,include,meets eligibility criteria,Deterministic Credit Assignment for Multi-Agent Portfolio Management via a Provenance DAG
+https://openalex.org/W4414690661,include,meets eligibility criteria,MountainLion: A Multi-Modal LLM-Based Agent System for Interpretable and Adaptive Financial Trading
+https://openalex.org/W7164403684,include,meets eligibility criteria,"Audit-Safe Agentic RAG Framework for Regulated Enterprise Systems: A Trustworthy AI Architecture for SAP, Finance, Healthcare, and Government Workflows"
+https://openalex.org/W7130570750,include,meets eligibility criteria,Agentic Portfolio Construction: A Multi-Agent Architecture for LLM-Driven Financial Asset Allocation
+https://openalex.org/W7155623989,include,meets eligibility criteria,Autonomous AI Agents in Regulated Financial Services — Governance Framework Under DORA and the EU AI Act
+https://openalex.org/W7133543622,include,meets eligibility criteria,Autonomous AI Agents in Regulated Financial Services — Governance Framework for Agentic Systems Under DORA and the EU AI Act
+https://openalex.org/W7226034491,include,meets eligibility criteria,Trust-Aware Tool Selection for Financial-Service Generative AI Agents: A Runtime Trust Scoring Framework
+https://openalex.org/W4416195096,include,meets eligibility criteria,"Large Language Model Agents for Investment Management: Foundations, Benchmarks, and Research Frontiers"
+https://openalex.org/W7168014967,include,meets eligibility criteria,Future Trends in Agentic AI for Financial Auditing
+https://openalex.org/W7239830751,include,meets eligibility criteria,Architecting Trust-Aware Agentic AI Ecosystems for Financial Platforms Using Multi-Agent Orchestration and Real-Time Audit Intelligence
+https://openalex.org/W7234770293,include,meets eligibility criteria,"Responsible Agentic Finance: An Integrated Architecture for Explainability, Observability, and Meaningful Human Control in Automated Credit Decisioning"
+https://openalex.org/W4416034134,include,meets eligibility criteria,"Large Language Model Agents in Finance: A Survey Bridging Research, Practice, and Real-World Deployment"
+https://openalex.org/W7116721578,include,meets eligibility criteria,"Agentic AI for Autonomous, Explainable, and Real-Time Credit Risk Decision-Making"
+https://openalex.org/W7223913009,include,meets eligibility criteria,NumTrace: Auditing the Number Provenance of Financial Analyst Agents
+https://openalex.org/W4406032573,include,meets eligibility criteria,LLM-Powered Multi-Agent System for Automated Crypto Portfolio Management
+https://openalex.org/W7138887866,include,meets eligibility criteria,AUDITRY: AN AGENTIC AI SYSTEM FOR TAX AND FINANCIAL AUDITING
+https://openalex.org/W7241969072,include,meets eligibility criteria,Multi-Agent Quantitative Investment Strategies
+https://openalex.org/W4403022947,include,meets eligibility criteria,Enhanced Investment Decision Making with a Reinforcement Learning-Based Multi-Agent Portfolio Management System
+https://openalex.org/W4410187480,include,meets eligibility criteria,Semantic Negotiation Among Autonomous AI Agents: Enabling Real-Time Decision Markets for Big Data-Driven Financial Ecosystems
+https://openalex.org/W7164850786,include,meets eligibility criteria,Multi-Agent Deep Reinforcement Learning with Dynamic Portfolio Weighting: A Novel Approach to Algorithmic Trading
+https://openalex.org/W7169793010,include,meets eligibility criteria,OpenPM: Auditable Point-in-Time Evaluation for LLM Portfolio-Management Agents
+https://openalex.org/W7164815156,include,meets eligibility criteria,FinGuard: An Adaptive Knowledge-Stratified Multi-Agent System for Stability and Compliance in Stock Trading
+https://openalex.org/W7155166101,include,meets eligibility criteria,COORDINATION AND COMMUNICATION PROTOCOLS FOR MULTI-AGENT FINANCIAL AI SYSTEMS IN AUTOMATED TRADING
+https://openalex.org/W7161835593,include,meets eligibility criteria,Hybrid Multi-Agent Decision Support System for Momentum-Based Financial Trading
+https://openalex.org/W7171021022,include,meets eligibility criteria,"Trusted financial data for agentic commerce: A multi-agent framework for credit risk, fraud detection, and secure payment decisions"
+https://openalex.org/W7164900891,include,meets eligibility criteria,Toward Expert Investment Teams: A Multi-Agent LLM System with Fine-Grained Trading Tasks
+https://openalex.org/W4401400501,include,meets eligibility criteria,Unleashing the Power of Multi-Agent Reinforcement Learning for Algorithmic Trading in the Digital Financial Frontier and Enterprise Information Systems
+https://openalex.org/W7233849202,include,meets eligibility criteria,"Can You Trust Your Finance Agent? Drift, Diagnosis and Auditable Intervention on One Shipped Financial Research Agent"
+https://openalex.org/W7170137441,include,meets eligibility criteria,Explainable Financial Forecasting Using Collaborative Artificial Intelligence Agents
+https://openalex.org/W4407377523,include,meets eligibility criteria,Multi-Agent Large Language Models for Traditional Finance and Decentralized Finance
+https://openalex.org/W4411612802,include,meets eligibility criteria,Architectures and Challenges of AI Multi-Agent Frameworks for Financial Services
+https://openalex.org/W7164036733,include,meets eligibility criteria,Big Data-Driven Explainable Agentic AI Decision Frameworks for Enterprise Innovation in FinTech Ecosystems
+https://openalex.org/W7204688921,include,meets eligibility criteria,Agentic Personal Finance Advisors with Privacy-Preserving Decision Logs: Federated Agents That Explain and Never Leak
+https://openalex.org/W4393403993,include,meets eligibility criteria,Enhancing Anomaly Detection in Financial Markets with an LLM-based Multi-Agent Framework
+https://openalex.org/W7124719010,include,meets eligibility criteria,A Survey on Multi Agent Framework for Asset Allocation and Portfolio Optimization
+https://openalex.org/W4414648481,include,meets eligibility criteria,GWise: A Graph-Structured Multi-Agent Framework for Service-Oriented and Generative-AI-Enabled Financial Trading Analytics
+https://openalex.org/W7133530454,include,meets eligibility criteria,BeeTrade A Multi-Agent Orchestration Framework for Algorithmic Trading
+https://openalex.org/W7203868438,include,meets eligibility criteria,AdaptInvest A Dynamic Multi-Agent Framework for Personalized Investment Advisory
+https://openalex.org/W7155062764,include,meets eligibility criteria,FinLumen: A Game-Theoretic Multi-Agent Framework for Rational Portfolio Management
+https://openalex.org/W7168183369,include,meets eligibility criteria,Explainable and Recourse-Aware Multilingual Agentic AI for Financial Guidance and Loan Decisioning
+https://openalex.org/W7114782805,include,meets eligibility criteria,Prompt Engineering in Finance: An LLM-Based Multi-Agent Architecture for Decision Support
+https://openalex.org/W7221516446,include,meets eligibility criteria,S.A.F.E agentic: a trustworthy credit scoring system with a conversational platform
+https://openalex.org/W7151825055,include,meets eligibility criteria,Adaptive Multi-Agent LLM Systems for Financial Trading: A Framework for Realistic Simulation and Dynamic Prompt Optimization
+https://openalex.org/W7171390967,include,meets eligibility criteria,FraudDebate-Agent: A Multi-Agent LLM Framework with an Evidence-Based Debate Mechanism for Financial Statement Fraud Detection
+https://openalex.org/W7197012664,include,meets eligibility criteria,Design of an intelligent agent for interpreting financial statements in microenterprises: a Design Science Research approach
+https://openalex.org/W7117574209,include,meets eligibility criteria,MASFIN: A Multi-Agent System for Decomposed Financial Reasoning and Forecasting
+https://openalex.org/W7167917355,include,meets eligibility criteria,A Multi-Agent LLM-Based System for Goal-Oriented Investment Guidance
+https://openalex.org/W7166583682,include,meets eligibility criteria,Agentic Finance: Architecting and Governing Agentic Trading System
+https://openalex.org/W4410055652,include,meets eligibility criteria,Self-Healing Multi-Agent Architectures for Continuous Regulatory Adaptation in the Financial Industry
+https://openalex.org/W4415344503,include,meets eligibility criteria,ElliottAgents: A Natural Language-Driven Multi-Agent System for Stock Market Analysis and Prediction
+https://openalex.org/W7161848536,include,meets eligibility criteria,An Explainable Human-in-the-Loop Agentic AI Framework for Continuous Financial Planning and Analysis Beyond Forecast Accuracy
+https://openalex.org/W7166722215,include,meets eligibility criteria,Agent Security Meets Regulatory Reality -- A Practitioner Systematization of Autonomous-Agent Threats and Controls in Regulated Financial Systems
+https://openalex.org/W7163200910,include,meets eligibility criteria,FinCom: A Financial Multi-Agent Demo with Disagree-or-Commit Deliberation
+https://openalex.org/W7171434860,include,meets eligibility criteria,Achieving Audit Log Completeness in Agentic RAG Systems: A Framework for SAP Financial Workflows
+https://openalex.org/W7219968141,include,meets eligibility criteria,Bayesian Multi-Agent Learning for Uncertainty-Aware Financial Decision Making
+https://openalex.org/W7204267842,include,meets eligibility criteria,Poisoning Agentic Alpha: Adversarial Vulnerabilities Across Roles and Architectures in Multi-Agent Trading Systems
+https://openalex.org/W4417002352,include,meets eligibility criteria,Orchestration Framework for Financial Agents: From Algorithmic Trading to Agentic Trading
+https://openalex.org/W7114790041,include,meets eligibility criteria,Vest.ai: A Multi-Agent Investment Research Assistant Using Large Language Models and Real-Time Financial Data Integration
+https://openalex.org/W7233818472,include,meets eligibility criteria,ChronoEntity: Auditable Agentic AI for Point-in-Time Entity Integrity in Financial Data Pipelines
+https://openalex.org/W7160131761,include,meets eligibility criteria,Event-Driven Financial Market Analyses Using a Multi-Agent Framework
+https://openalex.org/W7202036769,include,meets eligibility criteria,A Framework for Provable Consistency and Governance in Multi-Agent Generative AI Systems for Finance Management Reporting
+https://openalex.org/W7216818805,include,meets eligibility criteria,"Artificial Intelligence, Agent-Based Systems, And Machine Learning in Modern Financial Decision-Making: Toward Explainable, Fair, And Autonomous Financial Intelligence"
+https://openalex.org/W7214750999,include,meets eligibility criteria,A Convergent Agent-Based Framework for Auditable Algorithmic Governance: Ensuring Regulatory Compliance and Ethical Integrity in High-Stakes Fintech Architectures
+https://openalex.org/W7214801438,include,meets eligibility criteria,Self-Evolving Multi-Agent Symbolic Discovery for Financial Fundamental Analysis
+https://openalex.org/W7141757178,include,meets eligibility criteria,A Dialog-Based Multi-Agent System for Context-Aware Financial Analysis in SMEs
+https://openalex.org/W7238755638,include,meets eligibility criteria,Agentic AI Risk Management: Governance Protocols for Autonomous Multi-Agent Systems in Financial Services
+https://openalex.org/W7242465106,include,meets eligibility criteria,Applications of Intelligent Agents in Banking and Financial Operations
+https://openalex.org/W7221553456,include,meets eligibility criteria,SwingGuard: Risk-Conditioned Multi-Agent Swing Trading with Dual-Timescale Governance
+https://openalex.org/W7225913872,include,meets eligibility criteria,"An Agentic AI Framework for Financial Risk Assessment: Integrating Fraud Detection, Explainability, and Privacy Preservation"
+https://openalex.org/W7214756980,include,meets eligibility criteria,Measurement Boundaries in LLM Financial Agent Evaluation: Fixed-Tape Execution and Multi-Defect Auditing
+https://openalex.org/W7166802868,include,meets eligibility criteria,From Tasks to Teams: A Risk-First Evaluation Framework for Multi-Agent LLM Systems in Finance
+https://openalex.org/W7226034186,include,meets eligibility criteria,FAAB: A Benchmark for Fault Detection and Responsibility Attribution in Financial Multi-Agent Workflows
+https://openalex.org/W7117459740,include,meets eligibility criteria,A Synergistic Multi-Agent AI Framework for Cognitive Augmentation in Home Loan Credit Risk Assessment
+https://openalex.org/W7172484060,include,meets eligibility criteria,"Turning data into auditable action: Trust-by-design for agentic AI in finance, government, and corporate decision making"
+https://openalex.org/W7154966679,include,meets eligibility criteria,From Social Engineering to Financial Fraud: A Multi-Agent LLM Approach to Vishing Detection
+https://openalex.org/W4402683984,include,meets eligibility criteria,Can Large Language Models Mine Interpretable Financial Factors More Effectively? A Neural-Symbolic Factor Mining Agent Model
+https://openalex.org/W7225075155,include,meets eligibility criteria,A Multi-Agent-Based Distributed Decision Support System for Business–Finance Integration
+https://openalex.org/W7163873537,include,meets eligibility criteria,Governed AI Execution for Digital-Asset Markets: A Risk-Bounded Architecture for Auditable Trading Agents
+https://openalex.org/W7162469175,include,meets eligibility criteria,Market Regime Council for Dynamic Credit Assignment in Multi-Agent LLM Decision Systems
+https://openalex.org/W7159694031,include,meets eligibility criteria,TRACE: A Practical Framework for Implementing Compliance-Ready Multi-Agent AI Automation in Financial Services
+https://openalex.org/W7167833660,include,meets eligibility criteria,Systematic review of reinforcement learning for automated equity portfolio management from single agent to multi agent systems
+https://openalex.org/W4415254339,include,meets eligibility criteria,ENHANCING FISCAL ACCOUNTABILITY AND AUDITABILITY: A FRAMEWORK FOR DEPLOYING GENERATIVE AI PROCESS AGENTS IN PUBLIC SECTOR FINANCIAL ERPS
+https://openalex.org/W7107950738,include,meets eligibility criteria,MiniCrit-1.5B: Adversarial Multi-Agent Critique for Safe Autonomous Trading Systems
+https://openalex.org/W7161170239,include,meets eligibility criteria,AgenticAITA: A Proof-Of-Concept About Deliberative Multi-Agent Reasoning for Autonomous Trading Systems
+https://openalex.org/W4408063089,include,meets eligibility criteria,Integrating Traditional Technical Analysis with AI: A Multi-Agent LLM-Based Approach to Stock Market Forecasting
+https://openalex.org/W7154466927,include,meets eligibility criteria,Structured Prompting and Heterogeneous LLM Multi-Agent Framework for Financial Sentiment Analysis
+https://openalex.org/W7154954099,include,meets eligibility criteria,"Neuro-symbolic accounting agents learning SME financial ontologies for autonomous auditing, compliance reasoning, and adaptive reporting"
+https://openalex.org/W7220952249,include,meets eligibility criteria,Macro economists in the machine: a multi-agent LLM framework for commodity-related ETF portfolio construction
+https://openalex.org/W7147420427,include,meets eligibility criteria,"A Comparative & Systematic Review of Literature on the Impact of Agentic AI on Selected Financial Services: Banking, Insurance & Investment"
+https://openalex.org/W7167276393,include,meets eligibility criteria,Explainable Federated Deep Reinforcement Learning for Distributed Trading Agents over 6G-Enabled Wireless Edge Networks
+https://openalex.org/W7162682214,include,meets eligibility criteria,REGIQUANT: A MULTI-AGENT LLM AND REINFORCEMENT-LEARNING SYSTEM FOR REGIME-AWARE QUANTITATIVE TRADING
+https://openalex.org/W4385429402,include,meets eligibility criteria,Fintech Agents: Technologies and Theories
+https://openalex.org/W7238850650,include,meets eligibility criteria,"FinFolio-X: An Agentic AI Framework for Context-Aware, Risk-Controlled, and Explainable Financial Decision-Making"
+https://openalex.org/W4416232696,include,meets eligibility criteria,Designing a self-optimizing cloud-native autonomous finance system for SMEs using multi-agent reinforcement learning
+https://openalex.org/W7241953605,include,meets eligibility criteria,Agentic AI Architectures for Next-Generation Investment Advisory and Portfolio Intelligence
+https://openalex.org/W7160527697,include,meets eligibility criteria,Model-Based Systems Engineering Framework for Trustworthy Agent-Native Financial Gateways
+https://openalex.org/W7215114585,include,meets eligibility criteria,Federated Causal-Driven Autonomous Investment Advisory Framework with Privacy-Preserving Multi Agent Intelligence Analysis
+https://openalex.org/W7117705172,include,meets eligibility criteria,SAMP-HDRL: segmented allocation for multi-agent portfolio management via hierarchical deep reinforcement learning
+https://openalex.org/W7202343026,include,meets eligibility criteria,Governing Agentic AI in FinTech
+https://openalex.org/W7139048711,include,meets eligibility criteria,Artificial Intelligence for Quantitative Finance: A RAG-Augmented Multi-Agent Framework for Robust Equity Strategy Discovery
+https://openalex.org/W7170368118,include,meets eligibility criteria,PolicyAgent: A Multi-Agent Generative AI Framework for Automated Reasoning Checks and Policy-Constrained Compliance in Financial Services
+https://openalex.org/W7127290430,include,meets eligibility criteria,FinEvo: From Isolated Backtests to Ecological Market Games for Multi-Agent Financial Strategy Evolution
+https://openalex.org/W7125597026,include,meets eligibility criteria,‘Agentic RAG Systems for Real-Time Financial Decision Making: A Multi-Agent Framework with Model Context Protocol Integration’
+https://openalex.org/W7215037100,include,meets eligibility criteria,ESG and Financial Data Extraction and Correlation Analysis Using Multi‐Agent LLMs on Bank Reports
+https://openalex.org/W7216425168,include,meets eligibility criteria,FinRisk AgentNet: Multi-Agent LLM & ML Architecture for Agentic Fraud Risk Detection & Quantitative Financial Risk Management
+https://openalex.org/W7225716800,include,meets eligibility criteria,Agent4Crypto: A Dual-Reflective and Market-Feedback-Aligned LLM-Based Multi-Agent System for Cryptocurrency Trading
+https://openalex.org/W7213560710,include,meets eligibility criteria,A Brief Survey of LLMs and Intelligent Agents in Financial Investment Decision Making
+https://openalex.org/W7140291091,include,meets eligibility criteria,Hybrid Multi-Agent Reinforcement Learning and Blockchain Framework for Real-Time Transaction Integrity in Cloud-Driven Financial Systems
+https://openalex.org/W7125585194,include,meets eligibility criteria,Tiered Compliant AI System for Regulated Financial Institutions: ulti Agentic Execution Capable Framework with Built-In DLT Audit Trails for Financial Operations in DACH
+https://openalex.org/W7160514423,include,meets eligibility criteria,Auto Trader X: An Agentic AI and Retrieval-Augmented Generation Framework for Real-Time Explainable Financial Decision Support
+https://openalex.org/W7117572150,include,meets eligibility criteria,Multi-Agent Conversational System for Automated Stock Market Analysis and Decision Support Toward Inclusive Economic Growth
+https://openalex.org/W7162662270,include,meets eligibility criteria,From Knowing to Doing: A Memory-Controlled Benchmark for LLM Trading Agents on Stock Markets
+https://openalex.org/W7202151141,include,meets eligibility criteria,OpenClaw-FinAgent: A Modular Framework for Reliable Financial Agent Systems and Agentic Trading
+https://openalex.org/W7202392607,include,meets eligibility criteria,"RAG-AUGMENTED AGENTIC AI ARCHITECTURE FOR ENTERPRISE FINANCIAL SERVICES: INTEGRATING VECTOR INTELLIGENCE, AUTONOMOUS AGENTS, AND MCP-BASED INTEROPERABILITY FOR SCALABLE WEALTH MANAGEMENT PLATFORMS"
+https://openalex.org/W4405572383,include,meets eligibility criteria,Large Language Models and the Elliott Wave Principle: A Multi-Agent Deep Learning Approach to Big Data Analysis in Financial Markets
+https://openalex.org/W7223689650,include,meets eligibility criteria,Financial Fusion Hybrid Agent (FFHA): A Hybrid Reinforcement Learning Architecture for Financial Trading
+https://openalex.org/W7127973142,include,meets eligibility criteria,From Chatbots to Agentic AI: Digital Agents Transforming FinTech
+https://openalex.org/W7225344770,include,meets eligibility criteria,Beyond Scoring: Agentic AI for Active Credit Management and Financial Empowerment in India
+https://openalex.org/W7171494577,include,meets eligibility criteria,Autonomous Financial Intelligence: A Systematic Synthesis of Agentic AI Paradigms in Banking and Capital Markets
+https://openalex.org/W7236744386,include,meets eligibility criteria,LNX117: A Causal Multi-Agent Reinforcement Learning Framework for Adaptive Financial Market Prediction Under Dynamic Regime Shifts
+https://openalex.org/W7165687456,include,meets eligibility criteria,"IPO Finance Agent: Benchmark of LLM Financial Analysts Beyond Finance Agent v2, with Automated Rubric Generation, on the SpaceX (SPCX) IPO"
+https://openalex.org/W7133191669,include,meets eligibility criteria,Agentic AI in Retail Banking: Redefining Customer Service and Financial Decision-Making
+https://openalex.org/W4404283584,include,meets eligibility criteria,"Reimagining Credit Underwriting with Agentic AI : Real-Time Decisions, Transparent Scoring, and Inclusive Automation"
+https://openalex.org/W7169790853,include,meets eligibility criteria,"Agentic AI for Banking: A Predictive Framework for Credit Risk Assessment, Fraud Detection, and Customer Intelligence"
+https://openalex.org/W7166877939,include,meets eligibility criteria,AlphaQuanter: An End-to-End Tool-Augmented Agentic Reinforcement Learning Framework for Stock Trading
+https://openalex.org/W7220681837,include,meets eligibility criteria,Interactive Governance for Autonomous Financial Agents: A Separation-of-Powers Architecture for AI-Driven Portfolio Execution
+https://openalex.org/W7215085199,include,meets eligibility criteria,Multi-agent systems and hybrid algorithms based on fuzzy logic and neural networks for assessing investment attractiveness of the agro-industrial complex of Kazakhstan
+https://openalex.org/W7213946011,include,meets eligibility criteria,Policy-Driven Agentic Frameworks for Financial AI: Lessons from Portfolio Construction and CVA Risk Management
+https://openalex.org/W7160378778,include,meets eligibility criteria,"Ai-Enabled Family-Linked Credit Intelligence For Global Digital Banking Platforms: A Strategy, Analytics, And Agentic Governance Framework"
+https://openalex.org/W4414513193,include,meets eligibility criteria,Agentic AI in Finance: Building Autonomous Financial Assistants on AWS for Personalized Customer Solutions
+https://openalex.org/W7224815980,include,meets eligibility criteria,WHEN AI STARTS HANDLING MONEY: AGENTIC FINANCE AND THE TRANSFORMATION OF THE FINANCIAL ECOSYSTEM
+https://openalex.org/W7225468137,include,meets eligibility criteria,Finlet AI: An Evidence-Driven Multi-Agent Financial Intelligence Platform Using Model Context Protocol and Deterministic Risk Governance
+https://openalex.org/W7225301317,include,meets eligibility criteria,Agentic Finance Architect for Personalized Finance and Forecasting
+https://openalex.org/W4415317623,include,meets eligibility criteria,Agentic AI for Financial Crime Compliance
+https://openalex.org/W7167585713,include,meets eligibility criteria,"AI and Quantum Trading Agents: Cybersecurity, Governance, and Regulatory Challenges in Financial Decision-Making"
+https://openalex.org/W7216526470,include,meets eligibility criteria,Trusted Multi-Agent Generative AI for Real-Time Defense of U.S. Digital Payments: A Privacy-Preserving Governance Framework for Critical and Emerging Financial Technologies
+https://openalex.org/W7104022734,include,meets eligibility criteria,"AGENTIC AI ECOSYSTEMS INTEGRATING GOVERNANCE CONTROLS, PROGRAM MANAGEMENT STRUCTURES, AND ADAPTIVE PERSONALIZATION TO BALANCE CONSUMER AUTONOMY, TRANSPARENCY, AND FINANCIAL SYSTEM ACCOUNTABILITY"
+https://openalex.org/W7225389643,include,meets eligibility criteria,"AI Native Credit Risk Intelligence: Agentic Analytics, Real Time Decisioning and Modern Banking Risk Platforms"
+https://openalex.org/W7134185030,include,meets eligibility criteria,A Multimodal Agent for Stock Price Trend Forecasting
+https://openalex.org/W4414123223,include,meets eligibility criteria,Multi-Agent Memento: A Theoretically Grounded Framework for Coordinated Memory-Augmented Continuous Learning with Formal Convergence Guarantees in High-Stakes Financial Applications
+https://openalex.org/W7203681921,include,meets eligibility criteria,Mint-Agent: Introducing Finance-Native Agentic Foundation Models
+https://openalex.org/W7164884554,include,meets eligibility criteria,"AAIS: Agent Interoperability Standard — Complete Package (DSI · LHS · RIP), v1.16. A Prudential Measurement Framework for Autonomous Agent Diversity, Temporal Stability and Adversarial Robustness in Regulated Financial Institutions"
+https://openalex.org/W4410703888,include,meets eligibility criteria,"Agentic systems as catalysts for innovation in FinTech: exploring opportunities, challenges and a research agenda"
+https://openalex.org/W7163680668,include,meets eligibility criteria,"Event-Based Sentiment Analysis of Financial News Using Large Language Models: A Comprehensive Framework Integrating RAG, GNNs, and Multi-Agent Systems"
+https://openalex.org/W7138911181,include,meets eligibility criteria,Explanation-First Agentic Forecaster for Stock Market
+https://openalex.org/W7134179843,include,meets eligibility criteria,Modern Scalable Agentic AI Architecture for FinTech Transformation
+https://openalex.org/W7212222247,include,meets eligibility criteria,Autonomous Cognitive Agents for Financial Enterprise Orchestration: A Generative Framework for Intelligent Workflow Automation in Banking Systems
+https://openalex.org/W4398160938,include,meets eligibility criteria,FinMem: A Performance-Enhanced LLM Trading Agent with Layered Memory and Character Design
+https://openalex.org/W7161236075,include,meets eligibility criteria,Herculean: An Agentic Benchmark for Financial Intelligence
+https://openalex.org/W7142754029,include,meets eligibility criteria,FinTech 5.0: Strategic Transformation Through Agentic Artificial Intelligence
+https://openalex.org/W7164680294,include,meets eligibility criteria,Agentic Finance: From Prediction to Governed Action
+https://openalex.org/W7169759168,include,meets eligibility criteria,A GOVERNANCE MODEL FOR AGENTIC AI USE IN BANKING SYSTEMS
+https://openalex.org/W7156047593,include,meets eligibility criteria,Potentiality of Agentic AI in Banking Services: An Overview
+https://openalex.org/W7134238882,include,meets eligibility criteria,Toward a unified agentic framework for regime-aware portfolio optimization with LLM signals
+https://openalex.org/W7162799747,include,meets eligibility criteria,Representation Signatures and Risk-Feedback Alignment in LLM Trading Agents
+https://openalex.org/W7142927822,include,meets eligibility criteria,"Designing Financial Agents:Architectures,Ethics,andInstitutionalImpact"
+https://openalex.org/W4416232557,include,meets eligibility criteria,Structured Agentic Workflows for Financial Time-Series Modelling with LLMs and Reflective Feedback
+https://openalex.org/W7158629046,include,meets eligibility criteria,Governing Agentic Financial Execution in the Autonomous Enterprise
+https://openalex.org/W7162800768,include,meets eligibility criteria,"Paper Agents, Paper Gains: An Empirical Analysis of DeFi Investment Agents"
+https://openalex.org/W7143312373,include,meets eligibility criteria,"Next-Gen Intelligence: Fintech and Agentic AI for a Secure, Scalable Future"
+https://openalex.org/W7225437462,include,meets eligibility criteria,"Who Answers for the Agent? Agentic AI, Delegated Execution, and Accountability in the Corporate Finance Function"
+https://openalex.org/W7222831183,include,meets eligibility criteria,Agentic AI-Based Decision Support Architecture for Financial Risk Management
+https://openalex.org/W7138984481,include,meets eligibility criteria,"Agentic Tool-Based Decision Agents for Finance: A Survey of Sentiment, Event, and Risk Integration"
+https://openalex.org/W7168325240,include,meets eligibility criteria,"Utilization of Agentic AI in Financial Decision-Making: Optimizing Risk Profiles, Predicting Loan Approvals, and Automating Treasury Management in Digital Banking"
+https://openalex.org/W4404783297,include,meets eligibility criteria,CryptoTrade: A Reflective LLM-based Agent to Guide Zero-shot Cryptocurrency Trading
+https://openalex.org/W7235640240,include,meets eligibility criteria,"Too Smart to List? AI Disruption, Financial Reporting, and Corporate Governance in the IPOs of Chinese Fintech Ventures: Evidence from an Agent-Based Computational Model"
+https://openalex.org/W7166256521,include,meets eligibility criteria,An Agentic Framework for Financial Disclosure Intelligence
+https://openalex.org/W4416195283,include,meets eligibility criteria,FinReflectKG: Agentic Construction and Evaluation of Financial Knowledge Graphs
+https://openalex.org/W7204906128,include,meets eligibility criteria,Oculi: A Conversational Agentic Platform for Automated Credit Risk Analysis
+https://openalex.org/W7237075360,include,meets eligibility criteria,FINTRACK: Financial Decision Support using Agentic AI
+https://openalex.org/W4413536117,include,meets eligibility criteria,Agentic AI systems for autonomous financial decision-making
+https://openalex.org/W7154499518,include,meets eligibility criteria,A LLM - Based Agent Workflow for Financial Decision Support Using Financial Databases
+https://openalex.org/W7213162316,include,meets eligibility criteria,FinDS-Agent: A Cloud–Edge Collaborative Data Science Agent for Financial Analytics
+https://openalex.org/W7142729135,include,meets eligibility criteria,Personalized Finance at Scale: Agentic AI and the Future of Customer Experience
+https://openalex.org/W7165122670,include,meets eligibility criteria,HybridAgent-ML: An Intelligent Agent–Driven Hybrid Machine Learning Framework for Financial Anomaly Detection
+https://openalex.org/W7168296662,include,meets eligibility criteria,Can Agentic Trading Systems Pay for Their Own Intelligence?
+https://openalex.org/W7116211543,include,meets eligibility criteria,Rethinking profitability and trust in the sustainable finance implications of agentic AI
+https://openalex.org/W7203963979,include,meets eligibility criteria,How a Reinforcement Learning Agent learns and decides in Financial Markets
+https://openalex.org/W4416923496,include,meets eligibility criteria,FinGPT Agents: Reinforcement-Fine-Tuned LLMs for Financial Analytics
+https://openalex.org/W7225291816,include,meets eligibility criteria,Agentic AI for Quantitative Finance: A Decision Science Framework and Scoping Review of Intelligent Alpha Systems
+https://openalex.org/W4413465529,include,meets eligibility criteria,"The Rise of Agentic AI in Finance: Opportunities, Risks, and Human-Centric Integration"
+https://openalex.org/W7214715513,include,meets eligibility criteria,A Neuro-Symbolic Agentic Framework for Personal Finance: Bridging Deterministic Logic with Generative Reasoning
+https://openalex.org/W7163664383,include,meets eligibility criteria,Agentic Workflow Drift and Agentic Workflow Subversion: A New Risk Taxonomy for the Governance of Agentic AI in Financial Services
+https://openalex.org/W7214360047,include,meets eligibility criteria,Agent Memory with Episodic Retrieval for Financial Decision-Making
+https://openalex.org/W4410926033,include,meets eligibility criteria,Agentic AI with retrieval-augmented generation for automated compliance assistance in finance
+https://openalex.org/W7164866138,include,meets eligibility criteria,"Autonomous Artificial Intelligence Agents in Decentralized Finance: Governance, Coordination, and Value Creation"
+https://openalex.org/W4416618320,include,meets eligibility criteria,AI PB: A Grounded Generative Agent for Personalized Investment Insights
+https://openalex.org/W7225148766,include,meets eligibility criteria,Blockchain-Enabled Dynamic Consent Framework for Autonomous Retail Investment Agents
+https://openalex.org/W7134075485,include,meets eligibility criteria,"Human-Agent Collaboration in Decision-Making: A Systematic Review of Agentic AI in Augmenting Human Expertise in Healthcare, Finance, and Governance"
+https://openalex.org/W7225225400,include,meets eligibility criteria,AgenticFinBench: Benchmarking Financial Agents on Diverse Tasks from Real-World Requests
+https://openalex.org/W7166047937,include,meets eligibility criteria,Agentic AI Approach for Online Financial Fraud Detection
+https://openalex.org/W7220383275,include,meets eligibility criteria,Knowledge or Calculator? Decomposing the Skill Premium in Verifiable Financial Agent Workflows
+https://openalex.org/W7160255793,include,meets eligibility criteria,FROM AUTOMATION TO AUTONOMY: THE STRATEGIC ROLE OF GENERATIVE AND AGENTIC AI IN BANKING
+https://openalex.org/W7164761673,include,meets eligibility criteria,A Literature Review on Proactive Real-Time Monitoring of Banking IT Infrastructure: A Self-Healing Approach using Agent AI
+https://openalex.org/W7204784865,include,meets eligibility criteria,Traceability and Source Authority Guardrails for Agentic RAG-Based Financial Claim Verification
+https://openalex.org/W7202141410,include,meets eligibility criteria,SmartACT: Smart Contract Compliance Framework for Financial LLMs and Agents
+https://openalex.org/W7223087561,include,meets eligibility criteria,Faith Framework (v1.0) - Unified Agentic AI Governance for the Indian Financial Sector
+https://openalex.org/W7154283164,include,meets eligibility criteria,THE TRANSITION FROM AUTOMATION TO AUGMENTATION: A CONSTRAINT-AWARE FRAMEWORK FOR AGENTIC AI ADOPTION IN CORPORATE FINANCE FUNCTIONS
+https://openalex.org/W7156956268,include,meets eligibility criteria,"Agentic AI Frameworks: Building Autonomous, Self-Healing Systems for Financial Infrastructure"
+https://openalex.org/W7237276907,include,meets eligibility criteria,Engineering Human-in-the-Loop Control for Agentic AI: Fiduciary Oversight in Investment Management
+https://openalex.org/W7154707623,include,meets eligibility criteria,From Prediction to Persuasion: Agentic Recommendation Reason Generation for Regulatory-Compliant Financial AI
+https://openalex.org/W7166655943,include,meets eligibility criteria,"CLQT: A Closed-Loop, Cost-Aware, Strategy-Consistent Benchmark for Diagnostic Evaluation of LLM Portfolio-Management Agents"
+https://openalex.org/W7242011276,include,meets eligibility criteria,"AI Advises, Code Decides: A Sovereign Control Architecture for Generative and Agentic AI in Indian Banks, NBFCs and Fintechs"
+https://openalex.org/W7162249060,include,meets eligibility criteria,PortfoliQA: An Agentic RAG Framework for Knowledge Graph Question Answering via Structured Evidence Portfolios
+https://openalex.org/W7213888507,include,meets eligibility criteria,Do LLM Trading Agents Herd? A Market Microstructure Stress Test
+https://openalex.org/W4411758941,include,meets eligibility criteria,"Artificial Intelligence Agent Frameworks in Financial Stability: Innovations, Challenges, Applications"
+https://openalex.org/W7152033460,include,meets eligibility criteria,FinReporting: An Agentic Workflow for Localized Reporting of Cross-Jurisdiction Financial Disclosures
+https://openalex.org/W7224413597,include,meets eligibility criteria,FinEvo: Financial Language Agents Shape the Markets That Evaluate Them
+https://openalex.org/W4411571463,include,meets eligibility criteria,Agentic AI for Complaint Resolution in Financial Institutions Aligned with CFPB Regulations
+https://openalex.org/W7116105420,include,meets eligibility criteria,VERAFI: Verified Agentic Financial Intelligence through Neurosymbolic Policy Generation
+https://openalex.org/W7160442321,include,meets eligibility criteria,BizQuery: Agentic Financial Question Answering over Structured Data
+https://openalex.org/W7127290508,include,meets eligibility criteria,PredictionMarketBench: A SWE-bench-Style Framework for Backtesting Trading Agents on Prediction Markets
+https://openalex.org/W7172402488,include,meets eligibility criteria,FinDeepIndicator: Benchmarking Deep Research Agents in End-to-End Financial Indicator Construction
+https://openalex.org/W7160257926,include,meets eligibility criteria,"Artificial Intelligence-Driven Transformation in Financial Technology: Applications, Agents and Challenges"
+https://openalex.org/W7162849450,include,meets eligibility criteria,"Intelligent financial forecasting using transformers, neuro-symbolic AI, and agent-based systems"
+https://openalex.org/W7147051532,include,meets eligibility criteria,Agentic AI for Modern Financial Operations: A Blueprint for Intelligent and Autonomous Workflows
+https://openalex.org/W7225148395,include,meets eligibility criteria,"AStockArena: Beyond Returns, Can We Entrust Real Capital to the Decisions of Financial Agents?"
+https://openalex.org/W7165059489,include,meets eligibility criteria,Enterprise Agent Mesh Fabric for Financial Services: A Governance-First Control Plane Architecture for Scalable Agentic AI in Regulated Institutions
+https://openalex.org/W7117479235,include,meets eligibility criteria,ReAct Modular Agent: Orchestrating Tool-Use and Retrieval for Financial Workflows
+https://openalex.org/W7115017723,include,meets eligibility criteria,Cortical Learning Algorithms and Agentic AI Systems in BFSI: A New Paradigm for Cognitive Financial Intelligence
+https://openalex.org/W7221083568,include,meets eligibility criteria,AI ASSURANCE AS AN ARCHITECTURE OF TRUST IN PUBLIC FINANCIAL REGULATION IN THE AGENTIC AI ERA
+https://openalex.org/W7125630038,include,meets eligibility criteria,Intelligent Agent-Based Market Research: Cloud-Orchestrated Large Language Models as Financial Analysts
+https://openalex.org/W7241978914,include,meets eligibility criteria,HAA-Fin: A Hierarchical Agentic Architecture for Efficient Multimodal Financial Regulation Parsing
+https://openalex.org/W7132819271,include,meets eligibility criteria,"Natural-Language Finance Agents: Architectures, Governance, and Human–AI Collaboration for Enterprise-Scale Analytics"
+https://openalex.org/W7164061674,include,meets eligibility criteria,Agentic AI Drift Measurement and the Semantic Deviation Index (SDI): A Runtime Measurement Standard for the Governance of Agentic AI in Financial Services
+https://openalex.org/W7161717013,include,meets eligibility criteria,The Alpha Illusion: Reported Alpha from LLM Trading Agents Should Not Be Treated as Deployment Evidence
+https://openalex.org/W7223111957,include,meets eligibility criteria,A TIERED LIFECYCLE GOVERNANCE FRAMEWORK FOR AGENTIC ARTIFICIAL INTELLIGENCE IN FINANCIAL SERVICES
+https://openalex.org/W7214033583,include,meets eligibility criteria,Key Information Extraction and Automated Compliance Comparison of Financial Contracts via Neuro-Symbolic Agentic Frameworks
+https://openalex.org/W4416922821,include,meets eligibility criteria,FinGPT: Agent for Real-World Financial Analytics: Cross-Domain Enhancement with FinLoRA
+https://openalex.org/W7125116640,include,meets eligibility criteria,"From Prediction to Causation: Integrating Causal, Generative, and Agent-Based AI in Economics and Finance"
+https://openalex.org/W7160944840,include,meets eligibility criteria,The Ethics and Governance of Agentic AI in Financial Markets: A Systematic Review and a Normative Framework for Responsible Deployment
+https://openalex.org/W7162953700,include,meets eligibility criteria,"FRFP Governance Improves LLM Trading Agents: A Lean-Formalized, Shared-Window Evaluation"
+https://openalex.org/W7155199948,include,meets eligibility criteria,FORMALIZING THE CONSTRAINT SATISFACTION SCORE (FCSS) FOR SAFETY-CRITICAL AGENTIC FINANCIAL PLANNING
+https://openalex.org/W7216172970,include,meets eligibility criteria,Agentic Artificial Intelligence: Architectural Paradigms and Transformative Impact of Autonomous Financial Assistants across the Mortgage Lending Lifecycle
+https://openalex.org/W7130392031,include,meets eligibility criteria,Agentic AI Governance Framework for Real-Time Fraud Detection in Digital Payment Systems: A Multi-Layered Architecture for Financial Security
+https://openalex.org/W7131796845,include,meets eligibility criteria,Semantic Firewalls with Online Ensemble Learning for Secure Agentic RAG Systems in Financial Chatbots
+https://openalex.org/W7154057559,include,meets eligibility criteria,Conversations Risk Detection LLMs in Financial Agents via Multi-Stage Generative Rollout
+https://openalex.org/W7162861455,include,meets eligibility criteria,Adaptive API Support: A Human-in-the-Loop Agentic RAG Framework for Enterprise Financial Systems
+https://openalex.org/W7223873140,include,meets eligibility criteria,Operationalizing Governed Agentic Workflows in Regulated Finance: A Customer Zero Case Study using Zafin AIOS
+https://openalex.org/W7133620616,include,meets eligibility criteria,FinSec: A Generative Defensive Agent for Financial Dialogue Security via Multi-Stage Rollout
+https://openalex.org/W7168259393,include,meets eligibility criteria,"Agentic AI for Autonomous Arbitrage Trading in Equity and Cryptocurrency Markets: Concepts, Architecture, and Algorithmic Framework"
+https://openalex.org/W4416034537,include,meets eligibility criteria,Enhancing Financial RAG with Agentic AI and Multi-HyDE: A Novel Approach to Knowledge Retrieval and Hallucination Reduction
+https://openalex.org/W7165056357,include,meets eligibility criteria,"From Operational Closure to Autonomous Value Realization: Intent-Aware Finance, Agentic Governance, and the Autonomous Enterprise"
+https://openalex.org/W7221155324,include,meets eligibility criteria,Designing an Agentic AI Prototype for Corporate Financial Optimization Using Design Science Research
+https://openalex.org/W7171995724,include,meets eligibility criteria,Agentic AI Workflows for Financial Large Language Models Using LlaMA and LangChain Framework
+https://openalex.org/W7225988091,include,meets eligibility criteria,A Governance Control-Plane for Agentic AI in Regulated Financial Systems: A Fraud-Detection Case Study
+https://openalex.org/W7242517301,include,meets eligibility criteria,"Same Rating, Different Sources? Agreement, Citation Overlap, and Evidence Independence in LLM Investment Research Agents"
+https://openalex.org/W7168186958,include,meets eligibility criteria,"A Framework for Agentic AI-Driven Financial Fraud Detection, Investigation, and Risk Mitigation in Real-Time Payment Ecosystems"
+https://openalex.org/W7223113217,include,meets eligibility criteria,Verifiability-Weighted Autonomy: A Conceptual Framework for Governing Agentic Artificial Intelligence in Business-to-Business Credit Risk Management
+https://openalex.org/W4410049885,include,meets eligibility criteria,"Agentic AI for Secure Financial Data Processing: Real-Time Analytics, Cloud Migration, and Risk Mitigation in AWS-Based Architectures"
+https://openalex.org/W7148720354,include,meets eligibility criteria,Type-Checked Compliance: Deterministic Guardrails for Agentic Financial Systems Using Lean 4 Theorem Proving
+https://openalex.org/W7203654529,include,meets eligibility criteria,Engineering Lessons from Building a Compliance-Bounded Multi-Tenant Voice Agent in Financial Services
+https://openalex.org/W7140171585,include,meets eligibility criteria,Bridging the Gap: A Scholar-Practitioner Framework for Integrating NIST Agentic GenAI RMF into Financial Risk Management
+https://openalex.org/W4414077015,include,meets eligibility criteria,KRAFT³-QA: Korean financial text-table benchmark for evaluating tool-augmented agents on QA tasks
+https://openalex.org/W7163888893,include,meets eligibility criteria,"A Formal Decision Framework for Risk-Gated AI Execution Agents: Algorithms, Interfaces, and Control Logic for Governed Trading Bots"
+https://openalex.org/W7162674404,include,meets eligibility criteria,FundaPod: A Multi-Persona Agent Pod Architecture with Knowledge Graph Memory for AI-Assisted Fundamental Investment Research
+https://openalex.org/W7159736033,include,meets eligibility criteria,Assessing AI Systems in Financial Services using Agentic AI: The Case of the EU AI Act
+https://openalex.org/W7161778028,include,meets eligibility criteria,"Agentic Generative AI for Real-Time Fraud Detection: Integrating RAG, MLOps, and Behavioral Analytics in Financial Systems"
+https://openalex.org/W7212060963,include,meets eligibility criteria,"What LLM Trading Agents Actually Do in Production: A Six-Month, Population-Scale Record from Two Fleets"
+https://openalex.org/W7225868539,include,meets eligibility criteria,PFM-Agent: Orchestrating a Recurrent Reinforcement-Learning Policy with Behavioral-Economics Critics via LangGraph for Adaptive Personal Finance Management
+https://openalex.org/W7161644968,include,meets eligibility criteria,Compliance Digital Twins for Autonomous Financial Agents: Reliability-Aware Scenario Assurance via Calibrated LLM Evaluation
+https://openalex.org/W7165371347,include,meets eligibility criteria,Schema-Grounded Agentic AI for Regulatory-Compliant Data Access: Bridging Natural Language and Enterprise Data Governance in Financial Services
+https://openalex.org/W7237003235,include,meets eligibility criteria,"FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification"
+https://openalex.org/W7224897129,include,meets eligibility criteria,HAAE-RLPO: A Hybrid Agentic AI Framework with Preference-Guided Reinforcement Learning and Microservices for Enterprise Financial Fraud Detection
